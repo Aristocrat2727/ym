@@ -11,7 +11,7 @@ struct TapApp: App {
 
 // MARK: - Модель сообщения
 
-struct ChatMessage: Identifiable, Equatable {
+struct ChatMessage: Identifiable, Equatable, Codable {
     let id = UUID()
     var role: String   // "user" | "assistant"
     var text: String
